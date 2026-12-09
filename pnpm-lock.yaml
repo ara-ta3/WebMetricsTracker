@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@google-analytics/admin':
         specifier: ^10.0.0
-        version: 10.2.0
+        version: 10.3.0
       '@google-analytics/data':
         specifier: ^7.0.0
         version: 7.3.0
@@ -225,8 +225,8 @@ importers:
 
 packages:
 
-  '@google-analytics/admin@10.2.0':
-    resolution: {integrity: sha512-mX6wnzESNq4mjzYcVd3Y3+1iY3nLgDfPSHo7cEOZx5ZICYWVCKzoUyTMAhv0fOWtEJhA9WVkroT3LgbOdc6+tQ==}
+  '@google-analytics/admin@10.3.0':
+    resolution: {integrity: sha512-+2yX9W4aH2Ys4KO08A8hTGW8kKYMkKxOnHEbrjvdzUNDgX0RNIQoa/PMLkJNj/HRYZ0SpD22jv6Kew9AKCwLJA==}
     engines: {node: '>=22'}
 
   '@google-analytics/data@7.3.0':
@@ -1054,7 +1054,7 @@ packages:
 
 snapshots:
 
-  '@google-analytics/admin@10.2.0':
+  '@google-analytics/admin@10.3.0':
     dependencies:
       google-auth-library: 11.3.4
       google-gax: 6.17.0
