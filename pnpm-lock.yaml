@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@google-analytics/admin':
         specifier: ^10.0.0
-        version: 10.3.0
+        version: 10.3.1
       '@google-analytics/data':
         specifier: ^7.0.0
         version: 7.4.0
@@ -225,8 +225,8 @@ importers:
 
 packages:
 
-  '@google-analytics/admin@10.3.0':
-    resolution: {integrity: sha512-+2yX9W4aH2Ys4KO08A8hTGW8kKYMkKxOnHEbrjvdzUNDgX0RNIQoa/PMLkJNj/HRYZ0SpD22jv6Kew9AKCwLJA==}
+  '@google-analytics/admin@10.3.1':
+    resolution: {integrity: sha512-WFFWpFHiAtBFZFTuaVui5p77NxtHWKLsYnIQ6YeU09K6r60nUMMZAplIbcsYGtwx1kmAsTdSgSaR+1PPwQX+Bg==}
     engines: {node: '>=22'}
 
   '@google-analytics/data@7.4.0':
@@ -697,6 +697,10 @@ packages:
     resolution: {integrity: sha512-gv5OTOQ0RDINe2RaXLzYjssxi8C7HmrP+lDOZUFYEr9bXtz5NKF/HprcvjgYQRxxj9C9BA6Gk41eryZQHlcVig==}
     engines: {node: '>=22'}
 
+  google-gax@6.18.1:
+    resolution: {integrity: sha512-lERnZaz76OyOK+B6BEvTyqqUJUKtR1i4ktKalY9QCfRbW1TmrT/SbbxNHMbzjLTRA3vGbzBeEGGb8PGD/FtXxg==}
+    engines: {node: '>=22'}
+
   google-logging-utils@2.4.0:
     resolution: {integrity: sha512-4HXp/fPuY9ikEz1oCZeYe8fPGvOo0jF9uB2SSSWsDCzHRUeZhTjmpHOHxxeH4V2LnKUFDeHmjYnmvQo+94XpMg==}
     engines: {node: '>=22'}
@@ -1054,10 +1058,10 @@ packages:
 
 snapshots:
 
-  '@google-analytics/admin@10.3.0':
+  '@google-analytics/admin@10.3.1':
     dependencies:
       google-auth-library: 11.4.0
-      google-gax: 6.18.0
+      google-gax: 6.18.1
       server-destroy: 1.0.1
     transitivePeerDependencies:
       - supports-color
@@ -1396,6 +1400,22 @@ snapshots:
       - supports-color
 
   google-gax@6.18.0:
+    dependencies:
+      '@grpc/grpc-js': 1.14.7
+      '@grpc/proto-loader': 0.8.1
+      '@opentelemetry/api': 1.10.0
+      duplexify: 4.1.3
+      google-auth-library: 11.4.0
+      google-logging-utils: 2.4.0
+      node-fetch: 3.3.2
+      object-hash: 3.0.0
+      proto3-json-serializer: 4.2.0
+      protobufjs: 7.6.6
+      retry-request: 9.2.0
+    transitivePeerDependencies:
+      - supports-color
+
+  google-gax@6.18.1:
     dependencies:
       '@grpc/grpc-js': 1.14.7
       '@grpc/proto-loader': 0.8.1
