@@ -190,7 +190,7 @@ importers:
         version: 10.3.0
       '@google-analytics/data':
         specifier: ^7.0.0
-        version: 7.4.0
+        version: 7.4.1
       dotenv:
         specifier: ^18.0.0
         version: 18.0.10
@@ -229,8 +229,8 @@ packages:
     resolution: {integrity: sha512-+2yX9W4aH2Ys4KO08A8hTGW8kKYMkKxOnHEbrjvdzUNDgX0RNIQoa/PMLkJNj/HRYZ0SpD22jv6Kew9AKCwLJA==}
     engines: {node: '>=22'}
 
-  '@google-analytics/data@7.4.0':
-    resolution: {integrity: sha512-banB/mvJXVhOCyxDC8GKq3H/v6xTgJuGxei/qUpKoFCQ89IIWZm+YhWlLZSotMIONL5bQDn5bPoGcz9V97BixA==}
+  '@google-analytics/data@7.4.1':
+    resolution: {integrity: sha512-gmIs7o0oIk5eqtPZDGiYefMVm6hb2Yu0N7LC+sUzURcupuejhwOK4eNGjqPJaO4TJLLrp2xCdgXv02pJH1CTIQ==}
     engines: {node: '>=22'}
 
   '@grpc/grpc-js@1.14.7':
@@ -697,6 +697,10 @@ packages:
     resolution: {integrity: sha512-gv5OTOQ0RDINe2RaXLzYjssxi8C7HmrP+lDOZUFYEr9bXtz5NKF/HprcvjgYQRxxj9C9BA6Gk41eryZQHlcVig==}
     engines: {node: '>=22'}
 
+  google-gax@6.18.1:
+    resolution: {integrity: sha512-lERnZaz76OyOK+B6BEvTyqqUJUKtR1i4ktKalY9QCfRbW1TmrT/SbbxNHMbzjLTRA3vGbzBeEGGb8PGD/FtXxg==}
+    engines: {node: '>=22'}
+
   google-logging-utils@2.4.0:
     resolution: {integrity: sha512-4HXp/fPuY9ikEz1oCZeYe8fPGvOo0jF9uB2SSSWsDCzHRUeZhTjmpHOHxxeH4V2LnKUFDeHmjYnmvQo+94XpMg==}
     engines: {node: '>=22'}
@@ -1062,9 +1066,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@google-analytics/data@7.4.0':
+  '@google-analytics/data@7.4.1':
     dependencies:
-      google-gax: 6.18.0
+      google-gax: 6.18.1
     transitivePeerDependencies:
       - supports-color
 
@@ -1396,6 +1400,22 @@ snapshots:
       - supports-color
 
   google-gax@6.18.0:
+    dependencies:
+      '@grpc/grpc-js': 1.14.7
+      '@grpc/proto-loader': 0.8.1
+      '@opentelemetry/api': 1.10.0
+      duplexify: 4.1.3
+      google-auth-library: 11.4.0
+      google-logging-utils: 2.4.0
+      node-fetch: 3.3.2
+      object-hash: 3.0.0
+      proto3-json-serializer: 4.2.0
+      protobufjs: 7.6.6
+      retry-request: 9.2.0
+    transitivePeerDependencies:
+      - supports-color
+
+  google-gax@6.18.1:
     dependencies:
       '@grpc/grpc-js': 1.14.7
       '@grpc/proto-loader': 0.8.1
