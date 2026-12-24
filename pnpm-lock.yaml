@@ -196,7 +196,7 @@ importers:
         version: 18.0.10
       effect:
         specifier: ^4.0.6
-        version: 4.2.1
+        version: 4.2.2
       inversify:
         specifier: ^8.0.0
         version: 8.3.1(reflect-metadata@0.2.2)
@@ -635,8 +635,8 @@ packages:
   ecdsa-sig-formatter@1.0.11:
     resolution: {integrity: sha512-nagl3RYrbNv6kQkeJIpt6NJZy8twLB/2vtz6yN9Z4vRKHN4/QZJIEbqohALSgwKdnksuY3k5Addp5lg8sVoVcQ==}
 
-  effect@4.2.1:
-    resolution: {integrity: sha512-8iAVVp7ERkoZ/UnvdLryTMv84qJZTdcBHDJgKuPWsfZNrIvcE+otuWtFeEXvobvCmJqoJ++V18Va7ZjNbF2+xw==}
+  effect@4.2.2:
+    resolution: {integrity: sha512-iYBilUlMJY+NaRfUTB9XmljxG4Dm/q7NDTo6CP5qocYvB91+3XzcFtJnVxKHqU09HZ509TxPtQegXad6Uqnrpg==}
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -1339,7 +1339,7 @@ snapshots:
     dependencies:
       safe-buffer: 5.2.1
 
-  effect@4.2.1: {}
+  effect@4.2.2: {}
 
   emoji-regex@8.0.0: {}
 
